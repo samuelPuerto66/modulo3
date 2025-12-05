@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Hola Api Samuel Puerto",
+    "body": "Mi primer post",
+    "author": "Samuel Puerto",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Segundo post",
+    "body": "Otro contenido",
+    "author": "David",
+    "createdAt": "2025-12-05T19:00:19.968Z"
+  }
+]
